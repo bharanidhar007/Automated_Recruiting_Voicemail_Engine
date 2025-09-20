@@ -1,0 +1,9 @@
+component,unit,quantity_per_call,unit_cost_usd,notes
+BrightData,monthly_subscription,1,250.00,Pro-rated cost (divide by calls/month)
+Koldinfo,lookup,1,0.10,Estimate per-person lookup
+Telnyx,per_minute,0.333,0.02,Assume 20s per voicemail = 0.333 minutes
+Telnyx,per_call_overhead,1,0.005,Per-call connection overhead estimate
+ElevenLabs,per_minute,0.333,0.50,TTS price per minute estimate
+OpenAI,per_prompt,1,0.002,LLM cost per script
+S3,per_call,1,0.001,Storage/network amortized per audio
+Other,buffer,1,0.05,Misc overhead
